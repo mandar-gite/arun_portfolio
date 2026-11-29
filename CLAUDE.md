@@ -8,7 +8,8 @@ Audience: producers and investors. Tone: professional, warm, concise, not salesy
 - Hosted on **GitHub Pages** from `main` / root of `mandar-gite/arun_portfolio` (public repo).
   Live now at https://mandar-gite.github.io/arun_portfolio/
 - Planned custom domain **arunfulara.com** (Arun buys it, auto-renew on). DNS records are in README.md.
-- Deploy = commit + push to `main`. Always `git pull` first; work also happens from another session.
+- Git strategy: trimmed Git Flow in `docs/GIT_STRATEGY.md`. Branch from `develop`, PR to `develop`. Never commit to `main`.
+  Deploy = Mandar's release merge to `main` (Pages serves it). Always `git pull` first; work also happens from another session.
 
 ## Design
 - Dark cinematic theme. CSS vars in `:root` (`--bg`, `--ink`, `--muted`, `--accent` gold `#c9a46a`).
