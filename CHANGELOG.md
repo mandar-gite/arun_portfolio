@@ -13,6 +13,15 @@ Release steps are in `docs/GIT_STRATEGY.md`.
   live site, `develop` takes PRs, releases are tagged). `.gitignore` keeps tool state
   and session summaries out of the public repo.
 
+### Changed
+- **Typography pass.** Tracked capitals now appear only on short labels and buttons.
+  Nav, film meta lines and press sources are in sentence case. The kicker labels above
+  the hero name and the section headings are gone, and "Writer · Director · Mumbai"
+  sits under the name as an italic role line. Body text moves from Inter 300 to 400
+  for light text on the dark background. The hero name caps at 96px. Award rows show
+  the award first, with the festival and year on a muted line below. The Google Fonts
+  request drops the unused Cormorant 600 and Inter 300.
+
 ## [0.1.0] - 2026-11-29
 
 ### Added
