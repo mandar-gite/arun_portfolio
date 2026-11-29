@@ -117,9 +117,11 @@ git checkout -b release/0.2.0 origin/develop
 
 1. **Date the changelog.** Rename `## [Unreleased]` to `## [0.2.0] - <today>` and
    add a fresh empty `## [Unreleased]` above it.
-2. **Check the page locally.** Open `index.html` in a browser at desktop and phone
-   width. Search for leftover `TODO`. Check the footer still reads "Site by 72° AI
-   LABS" and links to https://72ai.in.
+2. **Check the page on the MacBook.** This gate is required. Serve the release branch
+   from coeus with `python3 -m http.server 8765 --bind 100.94.66.37` and open
+   http://coeus:8765/ on the MacBook over Tailscale. Check desktop and phone width.
+   Search for leftover `TODO`. Check the footer still reads "Site by 72° AI LABS" and
+   links to https://72ai.in. Merge only after Mandar approves what he saw.
 3. **Commit and open the PR to `main`:** commit `chore(release): 0.2.0`, title
    `release: 0.2.0`. The body lists the PRs in it and any manual steps.
 4. **Merge** with a merge commit, then tag:

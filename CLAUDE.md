@@ -10,6 +10,7 @@ Audience: producers and investors. Tone: professional, warm, concise, not salesy
 - Planned custom domain **arunfulara.com** (Arun buys it, auto-renew on). DNS records are in README.md.
 - Git strategy: trimmed Git Flow in `docs/GIT_STRATEGY.md`. Branch from `develop`, PR to `develop`. Never commit to `main`.
   Deploy = Mandar's release merge to `main` (Pages serves it). Always `git pull` first; work also happens from another session.
+- **Gate before any merge to `main`:** Mandar views `index.html` in a browser on his MacBook and approves it. Serve it from coeus over Tailscale (steps in `CLAUDE.local.md`). A curl check or a screenshot on coeus doesn't count.
 
 ## Design
 - Dark cinematic theme. CSS vars in `:root` (`--bg`, `--ink`, `--muted`, `--accent` gold `#c9a46a`).
