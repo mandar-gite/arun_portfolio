@@ -12,10 +12,18 @@ Release steps are in `docs/GIT_STRATEGY.md`.
 - **Git strategy.** `docs/GIT_STRATEGY.md` sets up trimmed Git Flow (`main` is the
   live site, `develop` takes PRs, releases are tagged). `.gitignore` keeps tool state
   and session summaries out of the public repo.
-
 - **Favicon.** An "AF" monogram in Cormorant Garamond, gold on the site's dark
   background: a 32px tab icon (bolder, for small sizes), a 180px Apple touch icon and a
   512px master in `assets/icons/`.
+
+### Fixed
+- **Placeholders hidden on the live site.** Visitors saw "[year]", "[runtime]", an
+  empty showreel box and "[Watch / trailer link]" buttons pointing at `#`. Placeholder
+  text (`ph`) and the blocks that only hold it (`pending`) now show only on the
+  preview hosts. Any other host hides them, so the default is safe. Film meta lines
+  are one span per item, so the dots between items follow what's visible. Add `?live`
+  to a preview URL to check the visitor view. `PRODUCT.md` now lists the 4 press
+  links as evidence on hand.
 
 ### Changed
 - **Typography pass.** Tracked capitals now appear only on short labels and buttons.
