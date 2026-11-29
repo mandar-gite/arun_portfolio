@@ -287,8 +287,8 @@
 <script>
 document.getElementById('y').textContent = new Date().getFullYear();
 
-// TODO: paste the Google Apps Script web app URL (Deploy → Web app → URL ending in /exec)
-const CONTACT_FORM_URL = 'PASTE_WEB_APP_URL_HERE';
+// Google Apps Script web app (contact-form.gs) — appends to Sheet + emails NOTIFY
+const CONTACT_FORM_URL = 'https://script.google.com/macros/s/AKfycbx7RhcXbsgqle1tuY4kMEX4fT6TyhkunolbcvNPT7Ejivgb0MVSvr_zAdnZnMG2E2DovQ/exec';
 
 (function () {
   const form = document.getElementById('contact-form');
