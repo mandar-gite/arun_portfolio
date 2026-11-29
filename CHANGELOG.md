@@ -13,6 +13,15 @@ Release steps are in `docs/GIT_STRATEGY.md`.
   live site, `develop` takes PRs, releases are tagged). `.gitignore` keeps tool state
   and session summaries out of the public repo.
 
+### Fixed
+- **Placeholders hidden on the live site.** Visitors saw "[year]", "[runtime]", an
+  empty showreel box and "[Watch / trailer link]" buttons pointing at `#`. Placeholder
+  text (`ph`) and the blocks that only hold it (`pending`) now show only on the
+  preview hosts. Any other host hides them, so the default is safe. Film meta lines
+  are one span per item, so the dots between items follow what's visible. Add `?live`
+  to a preview URL to check the visitor view. `PRODUCT.md` now lists the 4 press
+  links as evidence on hand.
+
 ### Changed
 - **Typography pass.** Tracked capitals now appear only on short labels and buttons.
   Nav, film meta lines and press sources are in sentence case. The kicker labels above

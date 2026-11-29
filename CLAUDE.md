@@ -16,7 +16,11 @@ Audience: producers and investors. Tone: professional, warm, concise, not salesy
 - Dark cinematic theme. CSS vars in `:root` (`--bg`, `--ink`, `--muted`, `--accent` gold `#c9a46a`).
 - Fonts: Cormorant Garamond (serif display) + Inter (body), Google Fonts.
 - Social icons: Font Awesome 6.5.2 **brands** CSS from cdnjs (`fa-instagram`, `fa-imdb`, `fa-linkedin`, `fa-letterboxd`).
-- `class="ph"` = gold italic placeholder text still to be filled in. `.poster.card` = text title card shown until a real poster image arrives.
+- `class="ph"` = gold italic placeholder text still to be filled in.
+  `class="pending"` = a block that only holds placeholders (showreel, empty award lists, link buttons).
+  Both are hidden on every host except the preview (coeus, 100.94.66.37, localhost, file). The script at the top of `<head>` decides.
+  On the preview, add `?live` to the URL to see the page as visitors will.
+  When a placeholder is filled, remove its `ph` class, and `pending` from its block. `.poster.card` = text title card shown until a real poster image arrives.
 - Footer credit must stay: "Site by 72° AI LABS" (exactly that capitalisation) linking to https://72ai.in, plain brand anchor text.
 
 ## Content (sections, top to bottom)
