@@ -12,6 +12,9 @@ Release steps are in `docs/GIT_STRATEGY.md`.
 - **Git strategy.** `docs/GIT_STRATEGY.md` sets up trimmed Git Flow (`main` is the
   live site, `develop` takes PRs, releases are tagged). `.gitignore` keeps tool state
   and session summaries out of the public repo.
+- **Favicon.** An "AF" monogram in Cormorant Garamond, gold on the site's dark
+  background: a 32px tab icon (bolder, for small sizes), a 180px Apple touch icon and a
+  512px master in `assets/icons/`.
 
 ### Fixed
 - **Placeholders hidden on the live site.** Visitors saw "[year]", "[runtime]", an
