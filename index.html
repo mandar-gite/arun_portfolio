@@ -63,6 +63,9 @@
   .film{display:grid;grid-template-columns:5fr 7fr;gap:56px;padding:56px 0;border-top:1px solid var(--line)}
   .film:first-of-type{border-top:0;padding-top:0}
   .poster{aspect-ratio:2/3;background:var(--bg2) center/cover no-repeat;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px}
+  .poster.card{flex-direction:column;gap:14px;text-align:center;padding:28px;background:linear-gradient(160deg,#1d1914,#0f0d0b);}
+  .poster.card .t{font-family:var(--serif);font-size:clamp(28px,3.4vw,40px);line-height:1.05;color:var(--ink)}
+  .poster.card .s{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent)}
   .film h3{font-family:var(--serif);font-weight:500;font-size:40px;line-height:1.1}
   .meta{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:12px 0 24px}
   .logline{font-family:var(--serif);font-style:italic;font-size:22px;line-height:1.5;margin-bottom:28px}
@@ -184,7 +187,7 @@
     <article class="film">
       <!-- TODO: assets/posters/shera.jpg
            CONFIRM with Arun: is "The Leopard of Bageshwar" the English/festival title of Shera? Year, runtime, language. -->
-      <div class="poster">Poster — Shera</div>
+      <div class="poster card"><span class="t">Shera</span><span class="s">A film by Arun Fulara</span></div>
       <div>
         <h3>Shera <span style="font-style:italic;font-size:.6em;color:var(--muted)">(The Leopard of Bageshwar)</span></h3>
         <div class="meta"><span class="ph">[year]</span> · Short · <span class="ph">[runtime]</span> · <span class="ph">[language]</span> · Writer / Director</div>
@@ -201,7 +204,7 @@
 
     <article class="film">
       <!-- TODO: assets/posters/phar-yar-sin.jpg. CONFIRM year. -->
-      <div class="poster">Poster — Phar Yar Sin</div>
+      <div class="poster card"><span class="t">Phar Yar Sin</span><span class="s">The Altar</span></div>
       <div>
         <h3>Phar Yar Sin <span style="font-style:italic;font-size:.6em;color:var(--muted)">(The Altar)</span></h3>
         <div class="meta"><span class="ph">[year]</span> · Short · 20 min · Hindi · Writer / Director</div>
@@ -218,7 +221,7 @@
 
     <article class="film">
       <!-- TODO: assets/posters/my-mothers-girlfriend.jpg -->
-      <div class="poster">Poster — My Mother's Girlfriend</div>
+      <div class="poster card"><span class="t">My Mother's Girlfriend</span><span class="s">A film by Arun Fulara</span></div>
       <div>
         <h3>My Mother's Girlfriend</h3>
         <div class="meta">2021 · Short · 15 min · Marathi, Hindi · Writer / Director</div>
@@ -242,7 +245,7 @@
 
     <article class="film">
       <!-- TODO: assets/posters/sunday.jpg -->
-      <div class="poster">Poster — Sunday</div>
+      <div class="poster card"><span class="t">Sunday</span><span class="s">A film by Arun Fulara</span></div>
       <div>
         <h3>Sunday</h3>
         <div class="meta">2020 · Short · <span class="ph">[runtime]</span> · Writer / Director</div>
@@ -279,7 +282,7 @@
     <h2><small>Writing</small>Books</h2>
     <article class="film">
       <!-- TODO: assets/books/shera-cover.jpg -->
-      <div class="poster">Cover — Shera</div>
+      <div class="poster card"><span class="t">Shera</span><span class="s">A graphic book</span></div>
       <div>
         <h3>Shera</h3>
         <div class="meta">Graphic book · <span class="ph">[year]</span> · Writer</div>
