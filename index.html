@@ -14,6 +14,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script>
+  // Placeholders show on the preview (coeus over Tailscale, localhost, file). Every other host is live and hides them.
+  // Add ?live to a preview URL to see the page as visitors will.
+  if (["coeus","100.94.66.37","localhost","127.0.0.1",""].includes(location.hostname) && !new URLSearchParams(location.search).has("live")) document.documentElement.classList.add("preview");
+</script>
 <style>
   :root{
     --bg:#0e0d0c; --bg2:#161412; --ink:#ece6dc; --muted:#9c9488; --line:#2a2622; --accent:#c9a46a;
@@ -27,7 +32,12 @@
   ::selection{background:var(--accent);color:var(--bg)}
   a{color:inherit}
   .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
-  .ph{color:var(--accent);font-style:italic} /* placeholder text — remove class once filled */
+  .ph{color:var(--accent);font-style:italic} /* placeholder text, remove class once filled */
+  /* live site: unfilled placeholders and the blocks that only hold them are hidden */
+  html:not(.preview) .ph,html:not(.preview) .pending{display:none!important}
+  .meta > span ~ span::before{content:"·";margin:0 .5em}
+  html:not(.preview) .meta > span::before{content:none}
+  html:not(.preview) .meta > span:not(.ph) ~ span:not(.ph)::before{content:"·";margin:0 .5em}
 
   /* nav */
   nav{position:fixed;inset:0 0 auto 0;z-index:10;background:linear-gradient(var(--bg) 40%,transparent);padding:22px 0}
@@ -138,7 +148,7 @@
   <div class="wrap">
     <a class="mark" href="#top">Arun Fulara</a>
     <ul>
-      <li><a href="#reel">Reel</a></li>
+      <li class="pending"><a href="#reel">Reel</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#films">Films</a></li>
       <li><a href="#writing">Writing</a></li>
@@ -161,7 +171,7 @@
 </header>
 
 <!-- SHOWREEL -->
-<section id="reel">
+<section id="reel" class="pending">
   <div class="wrap">
     <h2>Showreel</h2>
     <div class="video">
@@ -200,13 +210,13 @@
       <div class="poster card"><span class="t">Shera</span><span class="s">A film by Arun Fulara</span></div>
       <div>
         <h3>Shera <span class="alt">(The Leopard of Bageshwar)</span></h3>
-        <div class="meta"><span class="ph">[year]</span> · Short · <span class="ph">[runtime]</span> · <span class="ph">[language]</span> · Writer / Director</div>
+        <div class="meta"><span class="ph">[year]</span><span>Short</span><span class="ph">[runtime]</span><span class="ph">[language]</span><span>Writer / Director</span></div>
         <p class="logline">His family is leaving their Himalayan village for the city, and eleven-year-old Monu has never once seen Shera, the leopard everyone else swears is out there. His best friend Raju has until the day they leave to change that.</p>
-        <h4>Awards &amp; screenings</h4>
-        <ul>
+        <h4 class="pending">Awards &amp; screenings</h4>
+        <ul class="pending">
           <li class="ph">[Festivals and awards from Arun]</li>
         </ul>
-        <div class="links">
+        <div class="links pending">
           <a class="btn ghost ph" href="#">[Watch / trailer link]</a>
         </div>
       </div>
@@ -217,13 +227,13 @@
       <div class="poster card"><span class="t">Phar Yar Sin</span><span class="s">The Altar</span></div>
       <div>
         <h3>Phar Yar Sin <span class="alt">(The Altar)</span></h3>
-        <div class="meta"><span class="ph">[year]</span> · Short · 20 min · Hindi · Writer / Director</div>
+        <div class="meta"><span class="ph">[year]</span><span>Short</span><span>20 min</span><span>Hindi</span><span>Writer / Director</span></div>
         <p class="logline ph">[One-line logline from Arun]</p>
         <h4>Selected screenings</h4>
         <ul>
           <li>Indie Meme Film Festival <span class="ph">[+ other festivals and awards]</span></li>
         </ul>
-        <div class="links">
+        <div class="links pending">
           <a class="btn ghost ph" href="#">[Watch / trailer link]</a>
         </div>
       </div>
@@ -234,7 +244,7 @@
       <div class="poster card"><span class="t">My Mother's Girlfriend</span><span class="s">A film by Arun Fulara</span></div>
       <div>
         <h3>My Mother's Girlfriend</h3>
-        <div class="meta">2021 · Short · 15 min · Marathi, Hindi · Writer / Director</div>
+        <div class="meta"><span>2021</span><span>Short</span><span>15 min</span><span>Marathi, Hindi</span><span>Writer / Director</span></div>
         <p class="logline">On her birthday, a woman's son sees her with the woman she loves — and slowly realises the story was never about him.</p>
         <h4>Awards</h4>
         <ul>
@@ -258,7 +268,7 @@
       <div class="poster card"><span class="t">Sunday</span><span class="s">A film by Arun Fulara</span></div>
       <div>
         <h3>Sunday</h3>
-        <div class="meta">2020 · Short · <span class="ph">[runtime]</span> · Writer / Director</div>
+        <div class="meta"><span>2020</span><span>Short</span><span class="ph">[runtime]</span><span>Writer / Director</span></div>
         <p class="logline">Every Sunday, a quiet middle-aged man takes his seat at the neighbourhood barber's — not for the haircut, but for the young man holding the scissors.</p>
         <h4>Awards</h4>
         <ul>
@@ -271,7 +281,7 @@
         <ul>
           <li>Tampere Film Festival (premiere) · Frameline · Inside Out Toronto · Roze Filmdagen · Kashish Mumbai · Shorts Mexico · London Indian Film Festival</li>
         </ul>
-        <div class="links">
+        <div class="links pending">
           <a class="btn ghost ph" href="#">[Watch / trailer link]</a>
         </div>
       </div>
@@ -280,7 +290,7 @@
     <div class="dev">
       <h4>In development</h4>
       <h3>My Home Is In The Hills</h3>
-      <p class="meta">Debut feature · Writer / Director</p>
+      <p class="meta"><span>Debut feature</span><span>Writer / Director</span></p>
       <p class="ph">[Logline, stage (writing / financing / pre-production), and what he's looking for — producers, co-producers, investors.]</p>
     </div>
   </div>
@@ -295,13 +305,13 @@
       <div class="poster card"><span class="t">Shera</span><span class="s">A graphic book</span></div>
       <div>
         <h3>Shera</h3>
-        <div class="meta">Graphic book · <span class="ph">[year]</span> · Writer</div>
+        <div class="meta"><span>Graphic book</span><span class="ph">[year]</span><span>Writer</span></div>
         <p class="logline ph">[One-line description from Arun — and how it connects to the film]</p>
-        <h4>Details</h4>
-        <ul>
+        <h4 class="pending">Details</h4>
+        <ul class="pending">
           <li class="ph">[Illustrator · Publisher · Language]</li>
         </ul>
-        <div class="links">
+        <div class="links pending">
           <a class="btn ghost ph" href="#">[Buy / read link]</a>
         </div>
       </div>

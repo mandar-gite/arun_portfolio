@@ -74,20 +74,25 @@ lives people choose for themselves") is a placeholder until his answers arrive.
   `index.html`.
 - Riyad Wadia Award for Best Emerging Filmmaker, Kashish Mumbai International Queer
   Film Festival.
+- Press coverage of *My Mother's Girlfriend*, linked in Awards & Press: Film Companion
+  review ("A tender ode to desire"), Cinestaan review, The News Minute interview at
+  IDSFFK, SheThePeople review.
 - Portrait: `assets/arun.jpg`, low-res crop from a *Shera* promo card. Replace it when
   the original arrives.
 
 **Absent, never fabricate:** showreel, posters, book cover, high-res portrait,
 loglines for *Phar Yar Sin* and the feature, runtimes and years still marked
 placeholder, *Shera* festivals, book publisher and illustrator, trailer and watch
-links, quotes, press coverage. Unknowns stay as `class="ph"` placeholders.
+links, quotes, press coverage of the other films. Unknowns stay as `class="ph"`
+placeholders in the source, visible on the preview and hidden on the live site.
 
 ## Product Principles
 
 1. **The work leads.** Films, awards and screenings carry the case. The page frames
    them and gets out of the way.
-2. **Only confirmed facts.** No invented awards, quotes, credits or dates. A visible
-   placeholder beats a guess.
+2. **Only confirmed facts.** No invented awards, quotes, credits or dates. A gap beats
+   a guess: visitors see only confirmed content, and placeholders stay in the source
+   until Arun fills them.
 3. **Reachable in one step.** A producer, programmer or journalist finds the way to
    contact Arun without hunting.
 4. **Arun's own material only.** Images come from Arun or Mandar, never pulled from the
