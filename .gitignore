@@ -1,3 +1,9 @@
+# Tool state
 .remember/
 .serena/
-docs/changelog/*-session-summary.md
+
+# Notes stay local. GitHub Pages serves every tracked file, and the repo is public.
+*.md
+!/.github/**/*.md
+docs/
+contact-form.gs
