@@ -4,7 +4,7 @@
 // into CONTACT_FORM_URL in index.html. After editing this script, use Manage deployments → Edit → New version
 // so the URL stays the same.
 
-const NOTIFY = 'mandar.gite@72ai.com, aarunfulara@gmail.com';
+const NOTIFY = 'mandar.gite@72ai.in, aarunfulara@gmail.com';
 
 function doPost(e) {
   const p = e.parameter || {};
