@@ -16,7 +16,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/brands.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <script>
   // Placeholders show on the preview (coeus over Tailscale, localhost, file). Every other host is live and hides them.
   // Add ?live to a preview URL to see the page as visitors will.
@@ -34,6 +34,7 @@
   p,li{text-wrap:pretty}
   ::selection{background:var(--accent);color:var(--bg)}
   a{color:inherit}
+  button{font:inherit} /* buttons do not inherit the page font by default */
   .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
   .ph{color:var(--accent);font-style:italic} /* placeholder text, remove class once filled */
   /* live site: unfilled placeholders and the blocks that only hold them are hidden */
